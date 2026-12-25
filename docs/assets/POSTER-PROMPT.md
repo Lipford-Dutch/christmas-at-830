@@ -1,7 +1,22 @@
-# Hero poster provenance
+# Poster provenance
 
-Generated with the built-in imagegen tool for this project using the owner-confirmed Will, Nicole and Oscar appearance references. Private source photos are excluded from the repository. Likeness remains an artistic interpretation.
+Two versions of one design: `hero-poster.png` (wide, for the site and README) and `poster-one-sheet.jpg` (portrait, 2:3).
 
-## Art direction
+## The idea
 
-Create a premium cinematic Christmas romantic comedy promotional movie poster, landscape 16:9 composition with clear central safe area. Title exact 'CHRISTMAS AT 8:30'. Above title small 'WILL & NICOLE'. Tagline exact 'Everyone deserves a seat at the table.' Reference image 1 is Will identity, image 2 Nicole identity (woman only), image 3 Oscar cat identity. Preserve their recognizable mature faces, hair, natural proportions, no age reduction. Will wears navy merino sweater and charcoal wool coat, no hat. Nicole blonde with naturally wavy hair, cranberry dress under deep green coat. Couple stand closely outside a beautiful warm glowing late Victorian inn in snowy St Joseph Missouri at blue hour, warm intimate smiles toward each other. Oscar is large in lower foreground at hotel reception desk with brass bell, silver Persian dark face and vivid eyes, no bow tie in winter. Sophisticated theatrical photographic key art, tactile skin, cinematic amber and midnight teal, restrained snow, elegant large warm ivory serif movie title in the lower central space, luminous windows, evergreen garlands. Layered depth and graceful art direction, premium realistic Christmas movie poster. No other people, no brand logos, no laurels, no awards, no release date, no credits invented. Readable title. Small quiet footer 'A GENERALS OF CHAOS PRODUCTION'.
+The failed family photograph, staged as a formal portrait. Nicole sets the table for everyone and never sits. Oscar has taken the chair with her name on it. Tagline: "She never sits down. He won't get up."
+
+## How it was made
+
+- Nicole, Will and Oscar are AI-generated stills made for the pilot from owner-confirmed references. Their faces were not repainted for the poster. They were cut out, scaled and color graded. The hidden lower edge of each still was extended behind the table.
+- The dining room, table, chair, clock, tree and food were modeled and rendered in Blender.
+- Type was set separately, so names, tagline and credits stay editable.
+- Private source photos and full-size cast stills are not in this repository.
+
+## Details from the film
+
+- The clock reads 8:30.
+- Nicole and Will wear their December 23 looks, the night of the first group photograph.
+- The blue card carries the wish from the library scene, with the plate clock Will sketches at the cafe.
+- The table extension sits a little too high, as it does before the last shim goes in.
+- Oscar has no bow tie. He wears it only in June.

@@ -1,6 +1,8 @@
 # Christmas at 8:30
 
-![Christmas at 8:30 theatrical concept poster](docs/assets/hero-poster.png)
+![Christmas at 8:30 poster: Oscar the Persian sits in the chair reserved for Nicole while Nicole and Will stand behind the breakfast table](docs/assets/hero-poster.png)
+
+[Portrait one-sheet](docs/assets/poster-one-sheet.jpg) · [How the poster was made](docs/assets/POSTER-PROMPT.md)
 
 **A Christmas romantic comedy starring Will, Nicole & Oscar.**
 
@@ -23,7 +25,7 @@ A librarian who keeps a Victorian inn running has until Christmas Eve to save it
 | Structure | 120 slots, 119 generated clips and one local credit plate |
 | Pilot | Q001, Q012, Q048, Q120 |
 
-The poster is generated promotional concept art. The film and final likeness matching remain in production. No completed pilot or final film is represented as available.
+The poster is a composite of AI-generated stills of the cast and a dining room modeled and rendered in Blender. It is promotional art, not a film frame. The film and final likeness matching remain in production. No completed pilot or final film is represented as available.
 
 ## Explore
 
