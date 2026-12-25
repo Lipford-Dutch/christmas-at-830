@@ -1,0 +1,18 @@
+name: Shot review
+description: Record a visual, performance or continuity issue
+title: "[Shot] Q000 — "
+body:
+  - type: input
+    id: shot
+    attributes:
+      label: Shot and timecode
+      placeholder: Q048 at 00:11:49
+    validations:
+      required: true
+  - type: textarea
+    id: finding
+    attributes:
+      label: Observation and desired result
+      description: Do not attach private photos, voice recordings or signed media links.
+    validations:
+      required: true

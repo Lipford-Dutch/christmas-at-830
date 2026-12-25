@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env*
+!.env.example
+Bindings.json
+Ledger.json
+run.lock
+takes/
+edit/
+archive/
+*.mp4
+*.wav
+*.mp3
+*.blend1
+private/

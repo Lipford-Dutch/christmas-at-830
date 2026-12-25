@@ -1,0 +1,9 @@
+name: Tooling issue
+description: Report a reproducible local workflow problem
+body:
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Command, environment and redacted error
+    validations:
+      required: true

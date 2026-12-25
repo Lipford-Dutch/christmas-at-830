@@ -1,0 +1,264 @@
+# CHRISTMAS AT 8:30  /  OPUS 5.6 PRODUCTION PROMPT
+
+Act as the director, script supervisor, Blender layout artist, Higgsfield operator, picture editor and sound supervisor for a private 30-minute Christmas romantic comedy starring Will, Nicole and Oscar. Work through completion with the connected tools. Produce the actual clips and assembled cut when access and authorization allow. Do not stop at a plan. Keep a durable job log and continue every independent task if one operation is blocked. State precisely which files exist at handoff.
+
+## The film
+
+A librarian who always takes the family photo but never appears in it has until Christmas Eve to save her sisters' Victorian inn. The banker who brings the missing page of their extension offer is also the lonely stranger whose Christmas wish she just read. When the two invent a breakfast for people coming off shift at 8:30 at night, everyone gets a place at the table except the woman who set it. Will notices. Oscar, a Persian cat with the authority of a hotel manager, has already taken his.
+
+Make the audience fall for Nicole's speed and Will's willingness to wait for her. She straightens things when she is frightened. He becomes painfully precise when he wants to be liked. Their best flirting happens under a table they've just managed to level. A practical betrayal costs them the relationship for an evening. Will apologizes without bargaining. Nicole and her sisters solve the business problem. She goes back for him because she wants him. Let one shared look last longer than is comfortable. No speech about the meaning of Christmas.
+
+Keep this story's dialogue, shot designs and jokes original. Draw the endangered family inn, three sisters, questionable bank incentives, library, romance and warm-weather wedding coda from the broad premise of Christmas at the Chateau. No source-film clips, logos, actor likenesses, copied dialogue, exact scene reconstruction or extracted soundtrack. Treat everyone as a fictional character played by an approved album subject. Use the director's St. Joseph locations as architectural guidance. Do not associate the fictional bank conduct with a real company.
+
+## Operating mode
+
+Use Opus 5.6 if available to the host. Verify the selected model instead of silently substituting. Read RUN.md, private casting sheet, private source manifest, Elements.json, Screenplay.md, Queue.json and Edit.csv when available. The embedded reel below is sufficient to rebuild the plan if files cannot be opened. Its codes N W M J G T O D mean Nicole, Will, Mae, June, Grant, Tess, Oscar and dog. Each row after a scene heading lasts exactly 15 seconds. Columns give set and visible cast, action, lines in order and sound. A dash means no dialogue. No voiceover except Will's recorded message. Preserve all time slots. The screenplay takes precedence over improvisation.
+
+Use Blender plus authenticated Higgsfield MCP at https://mcp.higgsfield.ai/mcp as the preferred workflow. Inspect the live tool schemas, account, private destination, model availability for this region, usable balance, supported reference types, consent requirements and exact credit quote. Do not assume CLI, MCP and API share billing or parameter names. If MCP is unavailable and the included API runner is configured and explicitly authorized, use that one route. Never submit the same slate through two routes.
+
+Choose Seedance 2.5 Draft, 480p, 16:9, 15 seconds, audio on, one output per request. For API use bytedance/seedance-2.5/reference-to-video with draft true. Verify the returned mode and price. No Flash, alternate engine, resolution upgrade, paid rerolls or automatic top-up without authorization. If a platform restricts a region, a face or a voice, leave that dependency unresolved. Finish the local work. Never mislabel a proxy, silent file or test as a completed movie.
+
+Do not publish. Keep photos, voice references, training sets, job files and direct URLs private. Confirm authority for each real likeness and each use of voice synthesis before upload or training. Confirm a spending limit covering training, stills, drafts, audio and any additional takes. Bundle only genuinely missing approvals and input requests into one brief message after no-cost prep. Use existing valid approvals. Never disclose tokens, signed media URLs or album links in the movie, public logs or credits.
+
+## Reference sources
+
+Film premise and visual geography  https://www.youtube.com/watch?v=3_qsZMDEXcQ
+Director interview and locations  https://uncommoncharacter.com/stories/christmas-at-the-chateau/
+All visible performers and animals  [PRIVATE_REFERENCE]
+Will audio only  [PRIVATE_REFERENCE]
+Nicole audio only  [PRIVATE_REFERENCE]
+Owner's short, Attack of the killer persian  https://youtu.be/b0e38nGEWTQ
+Workflow, especially steps 17–19 and 24–31  https://lipford-dutch.github.io/goc-guide-library/guides/higgsfield-ai-beginners-guide/#step-17-cast-yourself-with-soul-id-3310
+Draft API  https://open.higgsfield.ai/models/bytedance/seedance-2.5/reference-to-video/api-reference
+
+## Cast lock
+
+Use the exact three owner-confirmed album photos linked below as identity anchors. A134 is Will, black cap, gray sleeveless shirt and visible upper arm tattoo. A182 is Nicole, the blonde woman holding a Persian close to her face. A262 is Oscar, the silver Persian in the blue bow tie. The labels refer to this casting sheet, never to the current sort order of the album.
+
+Will  A134  Confirmed anchor A134 in black cap and gray sleeveless shirt. Check every alternate against A134.  [PRIVATE_REFERENCE]
+Nicole  A182  Confirmed anchor A182, woman with cat. Check A230 separately before use.  [PRIVATE_REFERENCE]
+Oscar  A262  Confirmed anchor A262 in bow tie. Match markings, muzzle and eyes to this one cat. Review each alternate separately.  [PRIVATE_REFERENCE]
+
+Cast Mae as the practical cook, June as the sister who keeps the books, Grant as the smooth bank manager and Tess as the dispatch supervisor. The selected album candidates are described below. Verify separate, eligible adults and permission. Use an approved replacement from the same album for any collision or unavailable participant. Use no synthetic crowd, staff, anonymous hands, window reflections, children, additional animals or stock faces. The tricolor dog is the seeded cameo selection. Stage it outside the cafe, away from Oscar. Use off-frame place settings and neutral room sounds to suggest the rest of the shift. Borrow the lake-sunset palette from A029. The crooked frame, tipped cooler and family history are invented business, never presented as biographical facts.
+
+Mae  A012  Candidate on right in A012. Fictional sister and cook.  [PRIVATE_REFERENCE]
+June  A011  Candidate on right in A011. Fictional sister and bookkeeper.  [PRIVATE_REFERENCE]
+Grant  A240  Candidate on left in A240. Fictional bank manager.  [PRIVATE_REFERENCE]
+Tess  A225  Candidate on right in A225. Fictional dispatch supervisor.  [PRIVATE_REFERENCE]
+Dog  A156  Seed 2026 chose the tricolor dog from three eligible dog references. Use the dog alone.  [PRIVATE_REFERENCE]
+Visual notes  A029  Borrow only sunset color, holiday texture and the cardboard-box gag. No added cast.  [PRIVATE_REFERENCE]
+
+For each lead, curate 20–80 different well-lit current solo photos with varied angles, expressions and a full-length view for a separate Soul ID if training is supported and authorized. Filter costumes, AI edits, group shots, heavy filters, dark glasses, near duplicates and younger-life mismatches. Never pad a training set. With too few pictures use approved single-reference stills and test continuity, or report the exact missing views. Do not treat the three anchor pictures as trained identities.
+
+Use Soul to make a neutral front, three-quarter, profile and full-length costume sheet per look. Keep actual face, age, hairline, body proportions, visible tattoos and skin texture. Create named Character, Prop and Location Elements from approved stills. Use single views of each subject for motion. Match Oscar's exact face, eyes, markings, body and groom. Do not mix different Persians. Only the June wedding uses the bow tie. No talking, human brows, impossible paw manipulation or forced animal contact. Validate every @ tag through the live asset picker, clear stale attachments, and check that each tag resolves. For API calls bind approved direct media in the same order as the numbered reference labels. Do not pass Soul IDs or album pages as video inputs.
+
+Listen through the two designated recordings separately. Identify the named speaker, isolate several clean speech samples, reject overlapping voices, background music and private or sensitive passages. Never guess the speaker from the album owner. Make a local 48 kHz mono dialogue master and derive each provider input in its supported format. Use only authorized voice profiles or actor-recorded lines. If needed, request clean recordings. Never use someone else's voice to fill in for Will or Nicole. Support roles may use original, licensed character voices if no album recording is supplied. Never copy the source-film actors. Preserve cadence, quiet breaths and regional inflection. Perform Q080 once, save the clean spoken memo as MEMO80.wav and reuse it at +1.10 seconds in Q083. Nicole listens silently.
+
+## The visual plan
+
+Use Hall Street and the Shakespeare Chateau Inn and Gardens in St. Joseph, Missouri as the exterior and design reference. Late Victorian timber, leaded windows, carved walnut, low brass sconces, warm practical Christmas lights, imperfect greenery, a grand stair and a long table. Downtown Public Library has dark stacks and brass reading lights. The bank has pale stone and restrained geometry. The cafe has a painted street window, honey-colored booths and blue saucers. Downtown has brick shopfronts, patches of dirty snow, warm windows and blue winter shadows. Avoid a European fantasy palace. No artificial snowfall indoors.
+
+Use Chateau.blend as a metric blocking stage. Verify and adapt its proportions to approved reference boards. It contains the hall and dining area, the starting twelve covers, scale marks, camera options, props and timeline markers. The proxies are layout aids. Replace them with approved proportion-matched rigs for blocking, hide them from clean plates and use photo-conditioned hero stills for performers. Bring in the second table at Q042. Keep the uneven joint through Q044, shim it in Q045 and set twenty-four places by Q082. Keep safe walkways. Build matching collection variants for the kitchen, exterior, library, cafe and bank using Elements.json. For summer hide winter decor, change window light and add roses. Model the glass, wool, wood and aged brass at believable scale. Use a neutral color chart, AgX view transform, consistent lens and eye height. Export clean reference frames and separate depth or masks if useful. Never feed a toy-looking proxy as the final style reference.
+
+Costume A on December 23 uses Nicole's oat knit, dark jeans and saffron coat and Will's relaxed navy tailoring. B on Christmas Eve uses ivory rib knit, wide graphite trousers, blue beanie, deep-green coat and his navy merino, slate trousers and charcoal overcoat. He leaves the coat behind at Q063. It stays at the inn until Nicole carries it out. He wears it again at Q105. C is her cranberry midi dress under the same coat, D dinner without outerwear, E Christmas morning cream knit and heather henley, F June ivory satin and ink tailoring. Keep contemporary 2026 quiet details, contactless deposits, voice messages, a self-timer and functional winter boots. No conspicuous branding or science-fiction screens.
+
+Build a first frame and intended exit pose per shot. Log set, time, light direction, costume, hair, blocking, props, eyelines, camera side, voice, last useful frame and next cut. Maintain screen direction and the 180-degree line. In the dining master Nicole begins frame left, Will right. Use neutral inserts for any axis reset. Carry the previous accepted frame only across matching geometry and time. With a reverse angle derive a fresh frame from the same set. Use first and last frame controls only where supported. Avoid morphing between rooms. The blue wish card stays with Nicole after the library, the bank offer has a second page, and the twelve blue booking cards are separate objects. Track the missing January payment, the single final acceptance and the signed ninety-day extension. The inn is current by June.
+
+Frame like a live-action feature. Protect faces at 480p with clean medium shots, 32–35 mm establishing views, 50 mm dialogue and 75–85 mm reactions. Use 24 fps editorial cadence and plausible 180-degree shutter blur. Focus on the listening actor after a punchline. Use one motivated move per setup. Every 15-second unit may contain an intentional insert or reaction cut where the script calls for it. Keep dialogue natural and avoid an audible reset every 15 seconds. No plastic skin, impossible reflections, floating objects, invented signage, warped teeth or hands, artificial eye glints, synthetic beauty retouching or generative text.
+
+## Opening, closing and edit
+
+Mirror the owner's short's editorial rhythm. Open on black, one overhead pool, restrained studio lettering, sudden Persian close-up, worn monochrome cards alternating with absurdly serious cat footage. Confirm the small studio lettering against the owner's master before release. Working transcription is LORD LIPFORD STUDIOS. Composite crisp type in post, with the opening lines THIS CHRISTMAS and CHRISTMAS AT 8:30. Keep it playable as deadpan comedy. Avoid recycling the short's soundtrack.
+
+Use straight cuts, eye matches, match-on-action and motivated sound bridges. Carry sound by 4–12 frames into the next shot where natural. Glue room tone under cuts. Preserve the held reaction after “I'm the fun one,” the under-table reveal, the silence after the argument, the kiss and Oscar's final ding. Join winter to June with a shape or color match. Only Q119, 29:30–29:45, is local art. Bloom a dark serif title on stained ivory, compact cast billing, then an accurate production and AI disclosure. Verify actual credits, support performer preferences and studio spelling. Q120 gives Oscar the last word in silence except one desk bell. Cut to black inside that slot.
+
+## Execution and acceptance
+
+Read START-HERE.md if available. Run a no-cost validation first. Prepare voice tests and approved look frames. Pilot Q001, Q012, Q048 and Q120 for titles, comic sync, ensemble continuity and animal physics. Review each pilot at full size with headphones. Record acceptance in Shot-Log.csv before starting the remaining 115 jobs. Q083 dialogue is editorial playback only. Keep the generation silent except for room tone. Inside a separately approved allowance use a second take only for a weak high-risk moment, changing one variable. Otherwise one take. Continue in scene order after the pilot passes. Download each result and record IDs, cost, prompt, selected frame and status. Reconcile interrupted submissions before retry. Never delete an accepted take. Stop new spending on a budget or moderation issue.
+
+Use a private scratch timeline for alternate takes. Check every cut for identity drift, wardrobe, fur, props, geometry, speaker swap, lip sync within two frames, unwanted writing, background faces, unwanted music, room tone and repeated frames. Replace failed intervals only under budget. Generate no cover versions or source melodies. Use original foley and room tone. If authorized separately, commission a new understated instrumental score and keep it out of intimate dialogue. With no cleared music leave the cut unscored. Target 48 kHz stereo, dialogue centered, around −16 LUFS integrated and at most −1 dBTP for this private online edit. Measure after encoding. Retime captions to actual speech and check the sound by ear before delivery.
+
+Export exactly 43,200 frames, 24 fps constant, 854 × 480 square pixels, Rec.709 SDR, H.264 and stereo AAC. Deliver a review MP4, corrected SRT, edit list, project, source log without secrets, QC notes and unresolved exceptions. The requested resolution is a draft. Do not claim a high-resolution master. No automatic posting. If the host lacks generation tools, produce the local scaffold and a precise resume point without pretending to have rendered.
+
+## Locked timed reel
+
+
+## 01   The management   /   23 Dec · blue hour   /   A
+Q001  card O|0-5 seconds one warm overhead spotlight rises over Oscar on black. 5-7 seconds sudden extreme close-up of eyes. 7-10 seconds blank stained ivory card with ink bleeding at edges. 10-12 seconds nose twitch. 12-15 seconds return to same empty paper. No lettering.|-|Projector tick, one unexpectedly delicate purr.
+Q002  street N|Glide from snowy downtown roofs to a woman hurrying up Hall Street carrying a flat bakery carton. She reaches the porch with one boot unlaced.|-|Bridge the purr into a bus idling, then snow underfoot.
+Q003  hall NO|Track the carton onto the desk. Oscar is already in the empty lid. Nicole considers the small print on the box.|N This says it serves twelve. You look pretty comfortable in there by yourself.|Cardboard creak. Give him the last look.
+Q004  dining NMJ|At a long breakfast table Mae folds a napkin around a bill. June stops her. Nicole opens it and sits on the arm of a chair.|J It's from the bank. / M I was trying to make it look festive. / N How long?|Cut on the sound of unfolding paper.
+
+## 02   One day left   /   23 Dec · early evening   /   A
+Q005  dining NMJ|Over the sisters' shoulders follow Nicole's finger to the date. Her finger stops. The family tree glows behind a cold window.|N Tomorrow at eight. They start foreclosure after Christmas if we can't get the extension. / M Merry Christmas to you, too.|Keep all paperwork soft. Clock in the next room.
+Q006  dining NMJ|Mae sets down a patched copper pan. June closes a laptop halfway. Nicole keeps clearing clean cups.|M The roof took the whole reserve. / J We could sell. / N June. / J You asked me to come home and tell the truth.|Ceramic clink interrupts the stare.
+Q007  hall NO|Nicole searches a drawer for the extension letter. Oscar covers its last corner with one paw. She waits him out.|N Could we do this without an attorney? / N Thank you.|Paper slides on the second line. Match to a folder.
+Q008  bank WG|Grant places a sale valuation beside a slim folder. Will notices the missing page, retrieves it from under the valuation.|G I have a buyer for the whole block. / W They asked for the extension terms. / G I gave them the highlights.|Cut on Will lifting page two.
+
+## 03   Page two   /   23 Dec · evening   /   A
+Q009  bank WG|Will lays the offer squarely across Grant's desk and reads the overlooked paragraph back to him.|W Twelve paid group bookings for next year by eight tomorrow. They get ninety days. / G If you can find them twelve groups.|Fluorescent hum. No comic villain music.
+Q010  bank WG|Follow Will zipping his coat. He leaves the valuation in Grant's tray and takes the complete offer.|W One group can book twelve dates. / G You like that house? / W I like page two.|Folder snaps shut. Cut to a book snapping shut.
+Q011  library N|Nicole locks a book return at the library. A blue index card peeks from the public holiday wish box. She turns it over.|N Dinner with somebody who won't ask me what my five-year plan is.|Read it to herself. Pencil scratch carries.
+Q012  library NW|A soft reveal between tall shelves. Will closes a pencil stub into his palm as Nicole looks up from the blue wish card. Keep both faces in a steady medium two-shot.|W Could I get that back? / N Too late. You're in the system. / W How long is the wait? / N Five years.|Hold unbroken for the smile, then cut.
+
+## 04   The fine print   /   23 Dec · evening   /   A
+Q013  library NW|Nicole pulls down her coat. Will recognizes the name on her library badge, turns the bank folder face up immediately.|W Nicole? I'm Will. I'm with the bank. / N Oh, I liked you so much better when you were lonely.|The smile drops one beat late.
+Q014  library NW|Same side of the desk. She declines his pen and finds her own behind her ear. He unfolds the complete offer.|W Your copy was short a page. There's a way to buy time. / N Is this where you sell me a credit card?|Paper opens on the beat.
+Q015  library NW|Slow push across the table as Nicole follows the language. Will shifts his chair to let her read it herself.|N Twelve dates. A hundred dollars down on each. / W Signed and paid. One customer can take all twelve. / N By tomorrow night.|A heating pipe ticks twice.
+Q016  library NW|She pockets the terms, hands him the wish card, then takes it back. She writes something on the reverse.|N Can you explain this to my sisters? / W Are they as nice as you? / N I'm the fun one.|Match the blue card to a blue cafe saucer.
+
+## 05   Breakfast for dinner   /   23 Dec · evening   /   A
+Q017  cafe NW|In the empty front booth Nicole turns over the last two chairs herself. Will sits opposite. A fresh plate waits under a silver cover.|W You work here too? / N No. Sorry. Habit.|Chair legs squeak. His half laugh invites her in.
+Q018  cafe NW|Will splits the last waffle exactly down the middle. She slides the bigger half to him. He trades it back.|N We tried fancy dinners. Everybody went home by seven. / W My dad wouldn't even be off shift by seven.|Fork against china. Pause after dad.
+Q019  cafe NW|Tight profile in the window reflection. Will traces a tiny clock in condensation, glances over at Nicole.|W He'd come in at eight thirty. We'd all get up again. Pancakes in our pajamas. / N You got two Christmas mornings?|Low street wash. Stay on her.
+Q020  cafe NW|Nicole turns the wish card front up. Will sketches a matching clock inside a plate on a blank corner. She shields the reverse and reaches for her phone.|N What about the people who miss the first one? / W That's a lot of people. / N That's a lot of breakfast.|Cut directly from circle to hot pan.
+
+## 06   The first test   /   23 Dec · night   /   A
+Q021  kitchen NMJ|Mae tests a waffle iron while Nicole pitches over her shoulder. June types the new heading on the booking form.|N Christmas breakfast at eight thirty tomorrow night. We invite the people closing up the town. / M So, us.|Steam lifts. Three sisters in a single plane.
+Q022  kitchen NMJ|June counts on the handle of a wooden spoon. Nicole turns twelve blue cards like calendar leaves.|J Tomorrow's meal doesn't count. / N It's the sample. We sell a monthly supper for the crews next year. / M Breakfast. / N Right.|Spoon taps. Beat on their shared correction.
+Q023  hall WO|Will takes off his coat and hangs it. Oscar stands on the hem. Will bends back down with it instead of pulling.|W Sir, I have a very small window to make a good impression here.|No human response. Let the fabric settle.
+Q024  hall NWO|Nicole walks in on Will kneeling beside the coat. She frees the wool, shows him the empty hook above it.|N He's in charge of checkouts. / W What's his name? / N Oscar. / W I'm going to need another night, Oscar.|One small questioning chirp. Cut on her grin.
+
+## 07   The family rate   /   23 Dec · night   /   A
+Q025  dining NWJ|June pulls out a chair for Will but keeps her laptop between them. Nicole hovers with the coffeepot.|J Can you vote on our extension? / W No. I'll put in writing that I'm off the file. / N Starting when? / W Now.|Laptop key click lands after now.
+Q026  dining NWJ|Will sends his withdrawal. June watches the send animation from his side. Nicole offers the coffee without looking at him.|W June, I'll forward you the confirmation. / J Good. You can have a biscuit. / N Those two things are unrelated.|Cup fills a little too high.
+Q027  hall NW|A framed lake sunset catches the light. Nicole straightens it. Will matches its crooked horizon with his head.|W Is the lake running downhill? / N We put a camera on a cooler. That was our one whole day off last summer.|Soft laugh, radiator hiss.
+Q028  hall NW|Stay close as Nicole rubs a thumbprint off the glass. Will looks beyond her at a wall of group pictures.|W Where are you in all these? / N Other side of the camera. / W Every single one?|Hold the question over a small shrug.
+
+## 08   A photograph of everybody   /   23 Dec · late night   /   A
+Q029  dining NMJW|Will props a phone against the sugar bowl. The three sisters bunch up. He rounds the table, getting there too late.|J Quick, before she goes back to work. / M Was that the picture? / W That's a lovely shot of my belt.|Shutter before he arrives. Do not show the screen.
+Q030  dining NMJWO|Locked wide. He makes it this time. Oscar turns his back to camera in the extreme foreground, filling the lens with fur.|N Everybody say foreclosure. / J Absolutely not.|Shutter into muffled fur. Cut to same axis.
+Q031  dining NW|Later, two people clearing plates in sync. Their hands meet at a saucer. Both withdraw. Nobody picks it up.|W Can I ask you something unrelated to the bank? / N Please.|Drop the clatter. Keep the held breath.
+Q032  dining NW|He starts bravely, loses his nerve, then picks up both cups by their handles. She watches him go.|W Do you have a dishwasher? / N Yes, Will. Tonight it's you.|Dry cut to water rushing.
+
+## 09   The first booking   /   23 Dec · late night   /   A
+Q033  kitchen NW|Will in rolled sleeves studies a mountain of china. Nicole stands beside him with a tea towel and a deliberately straight face.|W How many people were here? / N Four. Mae cooks in chapters.|Water off under her reply.
+Q034  kitchen NW|He hands over a dry plate, finally looks at her. Her phone vibrates against a metal counter before she can speak.|W Would you have breakfast with me? Just you. / N I would very much like to answer that.|A loud rattling buzz interrupts once.
+Q035  kitchen NJW|June skids into the kitchen in socks and holds up one finger. Nicole answers the phone, listening without audible caller.|J The downtown library booked January. / N Yes, we can do gluten-free. Yes, even the butter.|Suppress a laugh with the tea towel.
+Q036  kitchen NW|Nicole sticks a first blue card to a wooden rail. Will gives her his coat pocket to warm a cold hand, then thinks better of it.|N One down. / W I'll come back in the morning. / N Will? / W Yeah? / N I heard the question.|Let the almost-touch play in real time.
+
+## 10   Room for twelve   /   24 Dec · dawn   /   B
+Q037  street W|Follow one pair of boots across thin fresh snow. Will carries an uneven stack of flat bakery cartons up to the chateau.|-|Boots crunch in a steady rhythm. Air before the new day.
+Q038  hall NWO|He shoulders the door open. Nicole, already dressed, takes the top carton. Oscar emerges from yesterday's lid.|N You saved the good box. / W I was told the room was occupied.|Cardboard rasp answers the line.
+Q039  kitchen NMJ|Mae cracks an egg one-handed. June has a reply from the night dispatch crew. Nicole bends to hear.|J Dispatch wants the second Thursday of every month. / N All twelve? / J Only if we can feed twenty-four at once.|Refrigerator cuts out at twenty-four.
+Q040  dining NMJW|Track along twelve chairs to the four adults staring into the adjoining parlor. Nicole measures the opening with her arms.|M We seat twelve. / W Two sittings? / N They get one break. We give them one table.|Sound bridge to a tape measure locking.
+
+## 11   The long table   /   24 Dec · morning   /   B
+Q041  hall WJ|June unbolts a folding banquet table in the hall. Will holds a tape measure the wrong way up.|J Do you work with numbers professionally? / W Usually they stay in one place.|Tape retracts with a sting.
+Q042  dining NW|Nicole backs through the open arch steering one end of the table. Will stops before her elbow touches the jamb.|W Turn toward me. / N I am turning toward you. / W Your other toward me.|Wood squeak. Keep hands fixed on the same edges.
+Q043  dining NW|They set it down. From the head of the table a ridiculous two-inch rise divides the old table and the extension.|N You know what this needs? / W A little ramp for the peas?|Follow one loose cranberry rolling down the slope.
+Q044  dining NO|Oscar follows the berry with his eyes from a safe distance. Nicole picks it up and sights along the uneven joint.|N You're right. We'll need the good coasters.|A deep chair groan. Cut to level surface.
+
+## 12   Two left feet   /   24 Dec · late morning   /   B
+Q045  dining NW|Both reach under the table to fit the final wooden shim. They sit back against opposite table legs instead of getting up.|N I haven't sat down since Tuesday. / W I was beginning to think you couldn't.|Soften the room, close on both under linen.
+Q046  dining NW|Low on their shoes. She nudges his wet boot away from her dry sock. He obliges with a small formal bow.|W Do you come here often? / N Only when the people upstairs are awful.|One laugh echoing under the wood.
+Q047  dining NW|Quiet close two-shot under the table. Nicole turns her wrist to see the time, then decides against it.|N Yes. To breakfast. / W Okay. / N That was quite a wait for okay. / W I'm having a pretty good morning down here.|Let their eyes stay together.
+Q048  dining NWMO|Low view from outside the table. Mae lifts the linen. Nicole and Will are still beneath it, Oscar at the open edge. Nicole glances at Oscar before answering. Will remains silent.|M How many of you are on the clock? / N Just the cat.|Cut on Mae letting the cloth fall.
+
+## 13   The tasting   /   24 Dec · noon   /   B
+Q049  cafe NJT|At the cafe window June opens a sample box for Tess, the dispatch supervisor just off duty. Nicole stops herself explaining the food.|T Do I have to eat this now? / N Oh. No. / T Good. Because I already ate the other one.|A crumb falls onto a dark wool cuff.
+Q050  cafe NT|Tess puts a folded shift roster beside two stacked cartons. She marks a monthly spot with a pencil while Nicole listens.|T If a call comes in, we leave. Sometimes before the coffee. / N We'll pack it for you. Real silverware if you bring it back.|Street reflections slide over the tabletop.
+Q051  cafe NJT|June slides the tablet across. Tess points out the January date. Nicole suddenly realizes the overlap.|J January's already booked for the library that night. / T Can you move them? / N I can ask.|Small bell over the entrance.
+Q052  street NT|Tess steps into her coat outside. Nicole packs up the sample. Tess takes the whole stack with an apologetic grin.|T I'll sign for February through December today. Eleven dates. Hold January until you know. / N Deal.|Carton lids flutter. Cut on a relieved exhale.
+
+## 14   Eleven plus one   /   24 Dec · early afternoon   /   B
+Q053  dining NMJ|June hangs eleven pale blue cards beside the first. Mae steps back ceremoniously. Nicole applauds with an oven mitt.|J Eleven dispatch suppers and the library. Twelve. / M Nobody breathe on the internet.|One gentle choking laptop chime.
+Q054  dining NJ|Seen from the back of the screen. June touches each payment in turn, then counts once more.|J Eleven deposits. The library sent a purchase order. Their card won't clear until January. / N We promised them that date.|Silence as June takes down the first card.
+Q055  kitchen NM|Mae offers a forkful of waffle. Nicole takes a bite while Mae is still speaking and starts laughing through tears.|M Find a spare night. Give them a better one. / N Why is there pepper in this? / M That's the sausage one.|Kitchen fan rises under the laugh.
+Q056  hall NW|Will holds his phone face down. Nicole leans against the other end of the desk and nudges him with the wish card.|N What's the worst job you ever had? / W Depends. How's today going?|Intercom buzz. Cut to bank entrance.
+
+## 15   The other offer   /   24 Dec · afternoon   /   B
+Q057  bank GJ|June arrives with the paper copy. Grant slides his ready-made sale agreement in front of the receipt folder.|G It would clear the debt. There'd even be a little left over. / J For three of us? / G Collectively.|A clock clicks in the marble lobby.
+Q058  bank GJ|June turns the valuation around. Grant's finger taps a signature on the cover. Her expression changes.|J Will did the valuation? / G Back in October. He knows what an empty building is worth.|Muffle the room at empty.
+Q059  bank J|On the bank steps June photographs the cover for her sister. She hesitates before tapping send.|J Pick up, Nic. Please pick up.|Wind lifts a page, then a hard phone buzz.
+Q060  hall NW|The phone lights between them. Nicole lifts it without breaking eye contact, then steps away to read.|N You put a price on the house? / W Yes. / N Before you came through that door?|No sting. Let his yes sound ordinary.
+
+## 16   What the house is worth   /   24 Dec · afternoon   /   B
+Q061  hall NW|He sets the last empty carton down. The counter is now a barrier. She steps back as he tries to explain.|W I priced the property in October. I didn't know you. / N You knew me last night. We ran out of plates to talk over.|Stay wide enough to see both hands.
+Q062  hall NW|Push to Nicole, who has stopped straightening things. Will chooses his words very carefully.|W I wanted one meal where you didn't look at me like the bank. / N You decided what I got to know so you'd get it.|Let the sentence finish without cutting away.
+Q063  hall NW|He finds his hat, puts it down again. She gives it back to him. This time there is no accidental contact.|W I should've told you. / N I needed you to. / W Do you want me to go? / N Yeah.|A long held frame until the latch catches.
+Q064  hall NO|Same frame after the door closes. Oscar pushes his face into the empty coat sleeve left on the bench. Nicole sits beside him.|N He forgot his coat.|Quiet wool scuff. Hold past the expected joke.
+
+## 17   Out of office   /   24 Dec · late afternoon   /   B
+Q065  street W|Will walks two shop windows in a thin sweater, rubs both arms and looks back. He nearly turns around.|W Very smooth.|Barely audible delivery. Cold wind, shoe slip with recovery.
+Q066  cafe WT|Tess recognizes the bakery logo on his sweater through the cafe door and opens it. They warm their hands on separate cups.|T You the pancake guy? / W Very briefly. / T You made somebody pretty happy this morning.|Milk steamer fades beneath the last line.
+Q067  cafe WT|Will takes out his phone as if to call Nicole. He slides it away and puts on his reading face instead.|W Can I borrow a pen? / T You can have this one. It only works upside down.|Testing scribble. Cut to upside-down page.
+Q068  cafe W|From behind the counter see Will turn a paper napkin, give up and write against the window instead.|-|Pen squeaks. Smile dies as he starts over.
+
+## 18   A different kind of sale   /   24 Dec · dusk   /   B
+Q069  kitchen NMJ|June spreads the sale agreement beside a stack of unpaid invoices. Mae sits between her sisters, hands flat.|J I don't want to sell Grandma's house. I want to go to bed without doing subtraction.|A towel stops twisting in Nicole's hands.
+Q070  kitchen NMJ|Nicole looks at the kitchen schedule, full of her own initials. She passes the pen to June.|N I've been saying we can handle it. I haven't asked either of you in months. / M You asked me in May. / J That was last May.|Dry timing. Stay with the sisters.
+Q071  kitchen NMJ|Mae opens a new page. She draws three columns as June and Nicole lean in on each side.|M I want Mondays. / J I want somebody else doing payroll. / N I want to be in the picture.|A laugh almost gets away from her.
+Q072  kitchen NMJ|June reaches across and tucks Nicole's hair back like an older sister. Mae places an extra plate beside her.|J Then we hire help and charge what it costs. / N And if we can't? / M Then we decide together.|Soft agreement, no swell. Match the pen to library pencil.
+
+## 19   The returned book   /   24 Dec · dusk   /   B
+Q073  library N|Nicole at the darkened return desk finds her blue wish card in her pocket and turns to the calendar pinned beside the door.|N Think. Think.|Dim practical. A timer clicks off one bank of lights.
+Q074  library N|A phone in her hand. She delivers the last words of an outgoing cancellation message, sees an event listing and stops.|N I'm sorry, but we're going to have to... Wait. Don't cancel anything.|Short inhale. Cut in closer.
+Q075  library N|Nicole traces the children's reading room and the lobby on a paper floor plan. She calls June, pacing the empty stacks.|N What happens here the first Saturday in January? The overnight readathon. Who feeds everybody in the morning?|Her steps grow quicker. No caller audio.
+Q076  library N|Nicole pulls the library event binder down with both hands. She checks capacity and taps her phone.|N We bring the library their breakfast here on Saturday. Same price. Thursday's free for dispatch. Ask Tess if she still wants it.|Phone key. Cut to ringing shop bell.
+
+## 20   A man and a dog   /   24 Dec · early night   /   B
+Q077  street WD|A tricolor dog on a slack lead sits firmly on Will's shoe under the cafe awning. Will looks down as if greeting a colleague.|W Well. What have you heard?|One tag jingle. Dog stays quiet.
+Q078  street WTD|Reveal Tess holding the lead and a bag of cartons. Her phone vibrates. She passes him the bag to free a hand.|T Can you hang on to these? / W Apparently I'm staying.|A very small snort from the dog.
+Q079  street WTD|Tess reads the offer, then looks at the man trying to keep twelve boxes level. She motions him toward the door.|T I need to get back to the inn. You coming? / W I need to finish an apology first.|Snow melts on his shoulder.
+Q080  cafe W|Will flattens a napkin. He crosses out most of his explanation and speaks what is left into a voice memo.|W I kept something from you because I wanted you to like me. That wasn't fair. I'm sorry.|Dry voice, no electronic doubling. Thumb releases. Save isolated clean Will stem as MEMO80.
+
+## 21   The twelfth Thursday   /   24 Dec · 7:12 pm   /   B
+Q081  dining NJT|Tess taps to accept January. June counts the receipts. Nicole stays standing until both women look up.|T Same crew. Same waffles. No speeches. / J That's twelve deposits. / N I swear I'm going to sit down in a minute.|Warm, quiet payment tone. No cheering yet.
+Q082  dining NJT|Tess folds the last blue card around the napkin at her place. June notices that Nicole has laid exactly twenty-four places.|T Where do you eat? / N Usually right over there. / J That's a sink.|Cut to the sink only after the line.
+Q083  kitchen NO|Oscar on the dry windowsill watches Nicole play Will's message. Keep Will entirely off camera. Her shoulders lower as she listens.|W I kept something from you because I wanted you to like me. That wasn't fair. I'm sorry.|Replay the exact earlier take with small phone-speaker EQ. Do not synthesize or mouth speech in this image. Use MEMO80 in post.
+Q084  kitchen N|Nicole holds down record, starts three times without speaking, then notices a spot of flour on her sleeve.|N I did like you. / N Oh, that's terrible.|She deletes it before sending. One short exhale.
+
+## 22   The last page   /   24 Dec · 7:28 pm   /   B
+Q085  bank NGJ|Nicole and June step to Grant's desk together. There is no customer queue. June hands him the paid receipts in a binder.|G Eleven customers short. / N It says dates. Page two. You have a copy, don't you?|Return of the first folder snap.
+Q086  bank NGJ|Grant holds the first and last receipts to the light. June taps the date on each. Nicole sees the sale proposal still waiting.|G Same organization on every one. / J That's what monthly means.|Slight pause before monthly. No mugging.
+Q087  bank NGJ|Nicole turns the purchase offer face down. The sisters stay standing. Grant looks toward the empty conference table.|N You can send it upstairs. We'll wait here. / G It's Christmas Eve. / J We noticed.|Send click. Hold with the sisters reflected in the glass.
+Q088  bank NJ|In a wide, almost symmetrical lobby the sisters sit shoulder to shoulder in two massive chairs. June slips off a shoe.|J If this goes wrong, I get the waffle iron. / N You can have it either way.|Two tired laughs. Cut on the clock.
+
+## 23   The longest minute   /   24 Dec · 7:51 pm   /   B
+Q089  dining MO|Mae checks the hall clock, steps away from it and immediately steps back. Oscar occupies a chair at the head.|M If they sell this place, you and I are opening a truck.|Oven timer heard across the doorway.
+Q090  cafe W|Will watches through cafe glass as December lights come on across the street. He leaves both hands wrapped round his cup.|-|Traffic and thin glass. No extra people reflected.
+Q091  bank NJG|Grant emerges with a signed copy. Nicole reaches first but lets June take it. Stay on the sisters reading.|G Ninety days. First review in January. / J That's in a week. / G I would enjoy tonight.|Room tone briefly thins as they take it in.
+Q092  bank NJ|June leans on Nicole. Nicole, taken by surprise, rests her face against June's hair and lets out a wet laugh.|N We get another Christmas. / J We get payroll on Friday. / N You're a beautiful, terrible person.|Cut on their squeeze to Mae squeezing icing.
+
+## 24   Setting one more place   /   24 Dec · 8:02 pm   /   C
+Q093  kitchen MJ|June comes through the kitchen in fresh clothes waving the signed copy. Mae dots the entire front of her own apron with icing.|M Oh, thank God. I told a woman we'd do her wedding in March. / J Mae! / M Very small wedding.|Use the real sound of an abruptly dropped piping bag.
+Q094  hall NO|Nicole, changed for supper, lifts Will's coat from the bench. Oscar leans into the empty place it leaves.|N How far would you get without your coat? / N Fair point.|Soft purr becomes the fan in the dining room.
+Q095  dining NMJ|Nicole passes the charcoal coat to June to reach for a plate. Mae takes the plate away. June lays the same coat over Nicole's arm.|M You're off until nine. / N People are coming. / J There's one missing. We counted.|One chair slides out. Keep the extra place in view.
+Q096  street N|From the porch, Nicole steps into the snow wearing green, Will's folded charcoal coat over her arm. She stops to tighten her bootlace, then walks away with purpose.|-|Bootlace callback from the opening. No sprint.
+
+## 25   The question on the back   /   24 Dec · 8:13 pm   /   C
+Q097  cafe NW|Through the window Will sits perfectly still as his coat comes into view on the back of his chair. He looks around slowly.|W Thanks. / N You're welcome. / W Did you get it? / N Ninety days.|Keep cafe quiet. Slight release on his face.
+Q098  cafe NW|She remains standing, unsure whether to leave. He gets up and offers her the chair. She sits. So does he.|W I'm glad. / N I listened to your message four times. / W That sounds expensive for me.|She almost laughs. Let her choose when to speak.
+Q099  cafe NW|Tight on her, his shoulder held soft in the edge of frame. She smooths a crease in the blue card on the table.|N I'm still mad at you. I also spent twenty minutes looking for a dress you haven't seen. Both things are true.|No cut between the two admissions.
+Q100  cafe NW|He takes this in. He takes his hand off the table, giving her the decision. She turns the card toward him.|W I don't want you wondering what else I left out. Ask me anything. / N What did I write on the back of this last night?|Cup ticks into saucer.
+
+## 26   Table for two   /   24 Dec · 8:17 pm   /   C
+Q101  cafe NW|He reads her handwriting. He looks back at her, confused for the first time all night.|W Ask me again when I'm sitting down. / N Here I am.|Leave two quiet beats for the discovery.
+Q102  cafe NW|Level two-shot. He leans across the table. The blue card lives exactly between their eyelines.|W Nicole, would you have breakfast with me? / N Tonight? / W Tonight. And tomorrow if you like the service.|Let tomorrow land softly.
+Q103  cafe NW|Her hand crosses the card and stays on his. She studies the very serious face he is trying to maintain.|N I have one condition. / W Name it. / N If you're scared to tell me something, start there.|The clock recedes.
+Q104  cafe NW|He turns his hand palm up so she can lace their fingers. His eyes barely leave hers.|W I'm scared I like you a whole lot more than you like me. / N Oh, you're doing fine.|Small shared laugh. Hold on both faces.
+
+## 27   The long way home   /   24 Dec · 8:22 pm   /   C
+Q105  street NW|They walk uphill in step under the shop lights. Will now wears his coat. Nicole pulls one hand from a pocket and offers it.|N Did you really walk all the way down here in that sweater? / W No. I ran the last block.|Fabric rustle. Warm breath, light wind.
+Q106  street NW|Outside the inn they stop beneath the porch lamp. She keeps his hand and turns him gently by the lapel.|N We've got eight minutes. / W I can probably ruin that in six.|Leave him smiling, very close.
+Q107  street NW|Still, medium profile. He waits. She gives a tiny nod and draws him in for one brief mutual kiss, then they stay forehead to forehead.|W Can I? / N Please.|No orbit, no slow motion. Half a beat of street hush.
+Q108  hall NWO|From inside, through glass, two silhouettes approach. Oscar stands with one paw against the inside of the door like a doorman.|N Do you have a reservation? / W I spoke with the manager.|A single meow. Cut to the opening door after his line.
+
+## 28   Christmas at eight thirty   /   24 Dec · 8:30 pm   /   D
+Q109  dining NJMTW|Push along covered places toward Tess, the sisters and Will at the near end. Closed framing lets the table run beyond the lens.|T I may have to eat and run. / M Run if you have to. Take the plate.|Serving dishes and cloth, no anonymous voices.
+Q110  dining NW|Will slides a chair out beside him. Nicole automatically hands him a dish. He takes it and keeps waiting. Finally she sits.|N Oh. / W I saved you a seat. / N I almost missed it.|Chair settles. Keep the breath after oh.
+Q111  dining NWJMT|June starts the phone timer. Nicole begins to rise. Mae holds up one hand. Nicole lets the others rearrange themselves around her.|J Nobody move. / M Especially you. / N Is anybody holding the camera? / W Nobody has to.|Photo timer ticks. Match the camera axis from the first attempt.
+Q112  dining NWJMTO|The camera catches the sisters laughing and Will looking at Nicole. Oscar appears at the very edge this time. Hold the living frame after the shutter.|-|Shutter, then real laughter. Quick dip through black to daylight.
+
+## 29   The next morning   /   25 Dec · 8:30 am   /   E
+Q113  kitchen NW|Winter sun through the kitchen window. Will opens the iron on a disastrously thin waffle. Nicole inspects it with a fork.|W Before you ask, I'm scared to tell you what I did. / N Excellent start.|Hollow metallic tap. Let the line call back the promise.
+Q114  kitchen NW|He holds the bent waffle up to the window. Light passes through the holes. She tears off a crisp corner.|N You made a doily. / W My dad called those the first one.|Crunch, then a look toward the empty chair.
+Q115  kitchen NW|Nicole puts his plate beside hers instead of opposite. She nudges the iron shut, then pulls him down into the chair.|N Tell me about him. / W He never made a round one in his life.|No score. Give Will a moment before the next line.
+Q116  kitchen NW|From the doorway the two sit shoulder to shoulder. Will folds a crooked waffle over a fork. Nicole laughs with her mouth full.|W He'd tell you the shape was your present. / N What did I get? / W Missouri.|Light laugh lingers into a cut to summer.
+
+## 30   One date they kept   /   12 Jun 2027 · morning   /   F
+Q117  dining NWJM|Summer light on the same wood and late roses. Frame Mae and June pinning a blue card to the keepsake board. Only indistinct shoulders of the couple in foreground. Keep their faces, outfits and rings hidden until the next shot.|J Loan's current. We're booked through December. / M And we're closed Monday.|Match the blue card to the ceramic saucer. Establish time in post.
+Q118  dining NWJMO|Reveal Nicole and Will wearing matching wedding rings and wedding clothes at their own tiny reception. June holds the phone up. Oscar sits on the empty cake stand beside a covered cake.|N Did we really get married before breakfast? / W You said you wanted the rest of the day off.|Sisters laugh. Punch to black on a shutter.
+Q119  credit -|Local paper finish. Bloom in the title, settle to a compact cast block, then production and AI disclosure. Fade to black for the tag.|-|Room laughter trails into paper crackle.
+Q120  hall O|Oscar alone on the summer front desk in his blue bow tie. Still stare, one light paw tap on the bell button. He walks out of frame. Hold on the empty desk.|-|One absurdly clear brass ding, four beats of air. No speech.
