@@ -4,6 +4,8 @@
 
 **A Christmas romantic comedy starring Will, Nicole & Oscar.**
 
+[![Production checks](https://github.com/Lipford-Dutch/christmas-at-830/actions/workflows/check.yml/badge.svg)](https://github.com/Lipford-Dutch/christmas-at-830/actions/workflows/check.yml) [![Publish film site](https://github.com/Lipford-Dutch/christmas-at-830/actions/workflows/pages.yml/badge.svg)](https://github.com/Lipford-Dutch/christmas-at-830/actions/workflows/pages.yml)
+
 [Visit the film site](https://lipford-dutch.github.io/christmas-at-830/) · [Read the screenplay](production/Screenplay.md) · [Production guide](production/START-HERE.md) · [Report a shot issue](../../issues/new?template=shot.yml)
 
 Everyone deserves a seat at the table.
