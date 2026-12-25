@@ -1,4 +1,7 @@
 # Changelog
+## 0.2.2 — Oscar's long coat
+- Both posters now show Oscar in his full long coat, matching the film. Everything else is unchanged.
+
 ## 0.2.1 — New poster
 - Replaced the launch poster with a wide poster and a portrait one-sheet based on the film's own story, cast looks and dining room.
 - Corrected Will's hair and Oscar's coat and eye color to match the approved references.
