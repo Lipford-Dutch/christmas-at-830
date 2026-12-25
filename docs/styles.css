@@ -5,3 +5,4 @@
 .hero{height:auto;min-height:0}.hero-art{position:relative;display:block;height:auto;width:100%;object-fit:contain}.hero-shade{display:none}.hero-copy{max-width:none;padding:35px 6vw;display:flex;align-items:center;justify-content:space-between;gap:25px}.hero-copy h1,.hero-copy>.eyebrow{display:none}.hero-copy p{font:italic 27px Georgia;margin:0}.hero-copy .actions{margin:0}.hero-note{position:static;padding:0 6vw 26px}@media(max-width:700px){.hero-copy{display:block}.hero-copy p{font-size:24px}.hero-copy .actions{margin-top:24px}.hero-art{min-height:0}.hero-note{font-size:8px}}
 
 .hero-copy h1{display:block;position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.poster.one-sheet{max-width:760px}.poster.one-sheet img{height:auto}
